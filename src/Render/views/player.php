@@ -62,8 +62,8 @@ return static function ( int $post_id, string $data_json, array $opts ): string 
 			<div class="vocasync-player__button-group">
 				<?php if ( ! empty( $opts['highlighting'] ) ) : ?>
 				<button type="button" class="vocasync-player__icon-btn" aria-label="<?php esc_attr_e( 'Toggle word highlighting', 'vocasync' ); ?>" data-action="toggle-highlighting" data-highlighting="on" title="<?php esc_attr_e( 'Toggle highlighting (H)', 'vocasync' ); ?>">
-					<svg class="vocasync-icon vocasync-icon--highlight-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><rect x="4" y="8" width="16" height="8" rx="1" fill="currentColor" opacity="0.3"/><path d="M8 12h8"/></svg>
-					<svg class="vocasync-icon vocasync-icon--highlight-off vocasync-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18" opacity="0.3"/><rect x="4" y="8" width="16" height="8" rx="1" opacity="0.3"/><path d="M4 4l16 16"/></svg>
+					<svg class="vocasync-icon vocasync-icon--highlight-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="8.5" width="11" height="7" rx="1.5" fill="currentColor" stroke="none" opacity="0.35"/><path d="M4 5h16"/><path d="M4 12h.01"/><path d="M9 12h6"/><path d="M20 12h.01"/><path d="M4 19h16"/></svg>
+					<svg class="vocasync-icon vocasync-icon--highlight-off vocasync-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g opacity="0.4"><path d="M4 5h16"/><path d="M4 12h.01"/><path d="M9 12h6"/><path d="M20 12h.01"/><path d="M4 19h16"/></g><path d="M4 4l16 16"/></svg>
 				</button>
 				<?php endif; ?>
 
