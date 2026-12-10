@@ -4,7 +4,7 @@ Tags: text-to-speech, tts, audio, accessibility, narration
 Requires at least: 6.2
 Tested up to: 7.0
 Requires PHP: 8.0
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,9 @@ Unchanged posts are never re-billed (content-hash deduplication).
 
 == Changelog ==
 
+= 1.1.1 =
+* The word-highlighting toggle has a new icon: a line of text with one word highlighted, instead of a shape that looked like a plus sign.
+
 = 1.1.0 =
 * 45 new VocaSync voices; the default is now Slate.
 * The previous voice names (alloy, onyx and the rest) keep working and map to their new voices until 31 March 2027. Existing audio is not regenerated.
@@ -102,6 +105,9 @@ First public release.
 * Spoken-form expansion of numbers, currency, and percentages in English; experimental support for several Latin-script European languages.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+A clearer icon for the word-highlighting toggle.
 
 = 1.1.0 =
 Adds VocaSync's 45 new voices. Existing audio and saved voice settings are kept.
