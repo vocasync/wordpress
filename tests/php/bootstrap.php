@@ -241,3 +241,15 @@ if ( ! function_exists( 'wp_is_using_https' ) ) {
 		return true;
 	}
 }
+
+// Player view helpers.
+if ( ! function_exists( 'esc_attr__' ) ) {
+	function esc_attr__( string $text, string $domain = 'default' ): string {
+		return esc_attr( $text );
+	}
+}
+if ( ! function_exists( 'esc_attr_e' ) ) {
+	function esc_attr_e( string $text, string $domain = 'default' ): void {
+		echo esc_attr( $text ); // phpcs:ignore
+	}
+}
